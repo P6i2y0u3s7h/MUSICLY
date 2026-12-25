@@ -1,0 +1,17 @@
+{
+  "name": "spotify-clone-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Production-quality Spotify-inspired music streaming web application",
+  "scripts": {
+    "dev": "concurrently -n \"FRONTEND,BACKEND\" -c \"green,cyan\" \"npm --prefix frontend run dev\" \"npm --prefix backend run dev\"",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:backend": "npm --prefix backend run dev",
+    "build": "npm --prefix frontend run build",
+    "install:all": "npm install && npm --prefix frontend install && npm --prefix backend install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "supabase": "^3.8.0"
+  }
+}
